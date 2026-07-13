@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Jurnal de Sală</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Jurnal Sală">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADBklEQVR4nO3dwW3TYBiAYRfYotceUdUNugNHlugASByQOgBLcGSHroBYB4lDJIRa3iR2nPQPeZ5j1drOl1d/6liJr65v7ib4lzevfQCMSxwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDeHXXr37+83/M3P3z+edQjOTsjjO7q+ubuGNvd/7H9TSLTSKM7ysvKsod3yB/+N4Ya3fpxHHiUl9zHaKNbOY5Vju8y+xhwdM5WSGvGsWK2l7Z4jDk6KwdJHCRxkJa/Q/rw+PHZT56maZqm+18/DjgeDvL09naapofH22c///rp24KtLVw5Xpbxx+b4OL0tk9/yfG2xJI6de9LH6e2c+YI+Zsex5z70cUp7TntuH/PimLV1fZzGrDnPegadrZDEQRIHSRwkcZDEQRIHSRwkcZCO+7mVQyy7VnSuhryUbeUgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SONeeFv2Cb4zdT/kV05YOUjiIImDJA6SOEjiIImDJA6SOEjz4pj1rqVvjjuNWXOe9QzOXjn23LoyTmnPac+9IrHkZWXnPpRxejtnvuBa1cL/ObbsSRmvZcvkl13FXH5V9uX+Lu3b7Ae06WOtuzY5WyGJgyQO0ppxrHiDwku7TeSYo7NykFaOY5VsL23Z2BhwdOuvHAce32WWsTHa6I7ysrL4KC+5jI2hRnes25VvjHBD9jM1wuiOGwdnzdkKSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRyk30LgiYqpNge/AAAAAElFTkSuQmCC">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADBklEQVR4nO3dwW3TYBiAYRfYotceUdUNugNHlugASByQOgBLcGSHroBYB4lDJIRa3iR2nPQPeZ5j1drOl1d/6liJr65v7ib4lzevfQCMSxwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDeHXXr37+83/M3P3z+edQjOTsjjO7q+ubuGNvd/7H9TSLTSKM7ysvKsod3yB/+N4Ya3fpxHHiUl9zHaKNbOY5Vju8y+xhwdM5WSGvGsWK2l7Z4jDk6KwdJHCRxkJa/Q/rw+PHZT56maZqm+18/DjgeDvL09naapofH22c///rp24KtLVw5Xpbxx+b4OL0tk9/yfG2xJI6de9LH6e2c+YI+Zsex5z70cUp7TntuH/PimLV1fZzGrDnPegadrZDEQRIHSRwkcZDEQRIHSRwkcZCO+7mVQyy7VnSuhryUbeUgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SONeeFv2Cb4zdT/kV05YOUjiIImDJA6SOEjiIImDJA6SOEjz4pj1rqVvjjuNWXOe9QzOXjn23LoyTmnPac+9IrHkZWXnPpRxejtnvuBa1cL/ObbsSRmvZcvkl13FXH5V9uX+Lu3b7Ae06WOtuzY5WyGJgyQO0ppxrHiDwku7TeSYo7NykFaOY5VsL23Z2BhwdOuvHAce32WWsTHa6I7ysrL4KC+5jI2hRnes25VvjHBD9jM1wuiOGwdnzdkKSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRyk30LgiYqpNge/AAAAAElFTkSuQmCC">
+<style>
+  :root{
+    --bg:#1B2430;
+    --surface:#232D3B;
+    --surface-2:#2B3646;
+    --border:#3A4556;
+    --text:#E8E3D8;
+    --text-dim:#9FA9B8;
+    --sage:#8AA98A;
+    --sage-dim:#5F7A60;
+    --gold:#C9A65C;
+    --danger:#C4726B;
+    --radius:10px;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Iowan Old Style','Georgia',serif;
+    min-height:100vh;
+    padding-bottom:60px;
+  }
+  .mono{font-family:'SF Mono','Consolas','Menlo',monospace;font-variant-numeric:tabular-nums;}
+  header{
+    padding:28px 20px 18px;
+    border-bottom:1px solid var(--border);
+    background:linear-gradient(180deg, var(--surface) 0%, var(--bg) 100%);
+  }
+  header h1{
+    margin:0;
+    font-size:1.5rem;
+    font-weight:600;
+    letter-spacing:0.02em;
+  }
+  header .sub{
+    color:var(--text-dim);
+    font-size:0.85rem;
+    margin-top:4px;
+    font-family:'SF Mono','Consolas',monospace;
+  }
+  .streak-row{
+    display:flex;
+    gap:5px;
+    margin-top:16px;
+    flex-wrap:wrap;
+  }
+  .streak-dot{
+    width:14px;height:14px;border-radius:3px;
+    background:var(--surface-2);
+    border:1px solid var(--border);
+  }
+  .streak-dot.done-a{background:var(--sage);border-color:var(--sage);}
+  .streak-dot.done-b{background:var(--gold);border-color:var(--gold);}
+
+  main{max-width:640px;margin:0 auto;padding:20px;}
+
+  .tabs{display:flex;gap:8px;margin-bottom:20px;}
+  .tab{
+    flex:1;
+    padding:10px;
+    text-align:center;
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    cursor:pointer;
+    font-family:inherit;
+    color:var(--text-dim);
+    font-size:0.9rem;
+  }
+  .tab.active{
+    background:var(--sage-dim);
+    color:var(--text);
+    border-color:var(--sage);
+  }
+
+  .view{display:none;}
+  .view.active{display:block;}
+
+  .card{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:16px;
+    margin-bottom:14px;
+  }
+
+  .day-picker{display:flex;gap:10px;margin-bottom:16px;}
+  .day-btn{
+    flex:1;
+    padding:14px;
+    border-radius:var(--radius);
+    border:1px solid var(--border);
+    background:var(--surface);
+    color:var(--text);
+    font-family:inherit;
+    font-size:1rem;
+    cursor:pointer;
+  }
+  .day-btn.selected{
+    background:var(--sage-dim);
+    border-color:var(--sage);
+  }
+  .day-btn .letter{
+    font-family:'SF Mono',monospace;
+    font-size:1.4rem;
+    color:var(--sage);
+    display:block;
+  }
+  .day-btn.selected .letter{color:var(--gold);}
+
+  .ex-name{
+    font-weight:600;
+    font-size:1.02rem;
+    margin-bottom:2px;
+  }
+  .ex-last{
+    font-size:0.78rem;
+    color:var(--text-dim);
+    font-family:'SF Mono',monospace;
+    margin-bottom:10px;
+  }
+  .sets-list{display:flex;flex-direction:column;gap:6px;margin-bottom:8px;}
+  .set-row{display:flex;gap:8px;align-items:center;}
+  .set-row span{color:var(--text-dim);font-size:0.8rem;width:16px;font-family:'SF Mono',monospace;}
+  .set-row input{
+    background:var(--surface-2);
+    border:1px solid var(--border);
+    border-radius:6px;
+    color:var(--text);
+    padding:8px;
+    font-family:'SF Mono',monospace;
+    font-size:0.95rem;
+    width:100%;
+  }
+  .set-row .rm{
+    background:none;border:none;color:var(--danger);cursor:pointer;font-size:1.1rem;padding:4px 8px;
+  }
+  .add-set{
+    background:none;
+    border:1px dashed var(--border);
+    color:var(--sage);
+    border-radius:6px;
+    padding:6px 10px;
+    font-family:inherit;
+    cursor:pointer;
+    font-size:0.85rem;
+  }
+
+  .primary-btn{
+    width:100%;
+    padding:14px;
+    background:var(--sage);
+    color:var(--bg);
+    border:none;
+    border-radius:var(--radius);
+    font-size:1rem;
+    font-weight:600;
+    cursor:pointer;
+    font-family:inherit;
+    margin-top:10px;
+  }
+  .primary-btn:active{opacity:0.85;}
+  .ghost-btn{
+    width:100%;
+    padding:10px;
+    background:none;
+    color:var(--text-dim);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    cursor:pointer;
+    font-family:inherit;
+    font-size:0.85rem;
+    margin-top:8px;
+  }
+
+  .history-entry{
+    border-bottom:1px solid var(--border);
+    padding:12px 0;
+  }
+  .history-entry:last-child{border-bottom:none;}
+  .history-date{
+    font-family:'SF Mono',monospace;
+    color:var(--gold);
+    font-size:0.85rem;
+    margin-bottom:6px;
+  }
+  .history-ex{margin-bottom:6px;}
+  .history-ex .name{font-size:0.92rem;font-weight:600;}
+  .history-ex .sets{color:var(--text-dim);font-size:0.82rem;font-family:'SF Mono',monospace;}
+
+  .empty{
+    text-align:center;
+    color:var(--text-dim);
+    padding:30px 10px;
+    font-size:0.9rem;
+  }
+
+  .footer-actions{display:flex;gap:8px;margin-top:20px;}
+  .footer-actions button{flex:1;}
+
+  .toast{
+    position:fixed;
+    bottom:20px;left:50%;
+    transform:translateX(-50%);
+    background:var(--sage);
+    color:var(--bg);
+    padding:10px 18px;
+    border-radius:8px;
+    font-size:0.9rem;
+    font-weight:600;
+    opacity:0;
+    pointer-events:none;
+    transition:opacity 0.3s;
+  }
+  .toast.show{opacity:1;}
+
+  input[type="file"]{display:none;}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Jurnal de Sală</h1>
+  <div class="sub" id="headerSub">se încarcă...</div>
+  <div class="streak-row" id="streakRow"></div>
+</header>
+
+<main>
+  <div class="tabs">
+    <button class="tab active" data-view="log">Antrenament</button>
+    <button class="tab" data-view="history">Istoric</button>
+    <button class="tab" data-view="stats">Progres</button>
+  </div>
+
+  <!-- LOG VIEW -->
+  <div class="view active" id="view-log">
+    <div class="day-picker">
+      <button class="day-btn" id="pickA" onclick="selectDay('A')">
+        <span class="letter">A</span>Picioare / Împins / Spate
+      </button>
+      <button class="day-btn" id="pickB" onclick="selectDay('B')">
+        <span class="letter">B</span>Posterior / Umeri / Spate
+      </button>
+    </div>
+    <div id="exerciseList"></div>
+    <button class="primary-btn" id="saveBtn" onclick="saveWorkout()" style="display:none;">Salvează antrenamentul</button>
+  </div>
+
+  <!-- HISTORY VIEW -->
+  <div class="view" id="view-history">
+    <div class="card" id="historyCard">
+      <div class="empty">Niciun antrenament înregistrat încă.</div>
+    </div>
+  </div>
+
+  <!-- STATS VIEW -->
+  <div class="view" id="view-stats">
+    <div class="card" id="statsCard">
+      <div class="empty">Fă câteva antrenamente ca să vezi progresul.</div>
+    </div>
+  </div>
+
+  <div class="footer-actions">
+    <button class="ghost-btn" onclick="exportData()">Exportă backup (.json)</button>
+    <button class="ghost-btn" onclick="document.getElementById('importFile').click()">Importă backup</button>
+  </div>
+  <input type="file" id="importFile" accept=".json" onchange="importData(event)">
+</main>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const STORAGE_KEY = 'jurnal_sala_v1';
+
+const PROGRAMS = {
+  A: [
+    "Genuflexiuni",
+    "Împins la piept cu haltera",
+    "Împins înclinat cu gantere",
+    "Ramat la aparat cu sprijin pentru piept",
+    "Lat Pulldown",
+    "Skull Crushers",
+    "Flexii cu bara EZ",
+    "Mers pe scări (5-7 min)"
+  ],
+  B: [
+    "Îndreptări românești (RDL)",
+    "Împins deasupra capului",
+    "Tracțiuni asistate",
+    "Ramat la cablu (Seated Row)",
+    "Leg Extension",
+    "Triceps Overhead Rope Extension",
+    "Flexii cu gantere pe bancă înclinată",
+    "Mers pe scări (5-7 min)"
+  ]
+};
+
+let state = loadState();
+let currentDay = null;
+let currentSets = {}; // { exerciseName: [{weight, reps}, ...] }
+
+function loadState(){
+  try{
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if(!raw) return { workouts: [] };
+    return JSON.parse(raw);
+  }catch(e){
+    console.error('Eroare la citirea datelor locale', e);
+    return { workouts: [] };
+  }
+}
+
+function persist(){
+  try{
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  }catch(e){
+    console.error('Eroare la salvare', e);
+    showToast('Eroare la salvare — spațiu local plin?');
+  }
+}
+
+function showToast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'), 2200);
+}
+
+// ---------- Tabs ----------
+document.querySelectorAll('.tab').forEach(tab=>{
+  tab.addEventListener('click', ()=>{
+    document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+    document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
+    tab.classList.add('active');
+    document.getElementById('view-'+tab.dataset.view).classList.add('active');
+    if(tab.dataset.view === 'history') renderHistory();
+    if(tab.dataset.view === 'stats') renderStats();
+  });
+});
+
+// ---------- Day selection & logging ----------
+function selectDay(day){
+  currentDay = day;
+  currentSets = {};
+  PROGRAMS[day].forEach(ex => currentSets[ex] = [{weight:'', reps:''}]);
+  document.getElementById('pickA').classList.toggle('selected', day==='A');
+  document.getElementById('pickB').classList.toggle('selected', day==='B');
+  document.getElementById('saveBtn').style.display = 'block';
+  renderExerciseList();
+}
+
+function lastEntryFor(exName){
+  for(let i = state.workouts.length - 1; i >= 0; i--){
+    const w = state.workouts[i];
+    if(w.exercises[exName] && w.exercises[exName].length){
+      return { date: w.date, sets: w.exercises[exName] };
+    }
+  }
+  return null;
+}
+
+function renderExerciseList(){
+  const container = document.getElementById('exerciseList');
+  container.innerHTML = '';
+  PROGRAMS[currentDay].forEach(ex=>{
+    const last = lastEntryFor(ex);
+    const card = document.createElement('div');
+    card.className = 'card';
+    let lastStr = 'Prima dată — fără istoric';
+    if(last){
+      const setsStr = last.sets.map(s => `${s.weight||'-'}kg×${s.reps||'-'}`).join(', ');
+      lastStr = `Ultima dată (${last.date}): ${setsStr}`;
+    }
+    card.innerHTML = `
+      <div class="ex-name">${ex}</div>
+      <div class="ex-last mono">${lastStr}</div>
+      <div class="sets-list" id="sets-${cssId(ex)}"></div>
+      <button class="add-set" onclick="addSet('${escapeAttr(ex)}')">+ adaugă set</button>
+    `;
+    container.appendChild(card);
+    renderSetsFor(ex);
+  });
+}
+
+function cssId(name){ return name.replace(/[^a-zA-Z0-9]/g,'_'); }
+function escapeAttr(str){ return str.replace(/'/g, "\\'"); }
+
+function renderSetsFor(ex){
+  const wrap = document.getElementById('sets-'+cssId(ex));
+  wrap.innerHTML = '';
+  currentSets[ex].forEach((set, i)=>{
+    const row = document.createElement('div');
+    row.className = 'set-row';
+    row.innerHTML = `
+      <span>${i+1}</span>
+      <input type="number" inputmode="decimal" placeholder="kg" value="${set.weight}"
+        onchange="updateSet('${escapeAttr(ex)}', ${i}, 'weight', this.value)">
+      <input type="number" inputmode="numeric" placeholder="reps" value="${set.reps}"
+        onchange="updateSet('${escapeAttr(ex)}', ${i}, 'reps', this.value)">
+      <button class="rm" onclick="removeSet('${escapeAttr(ex)}', ${i})">×</button>
+    `;
+    wrap.appendChild(row);
+  });
+}
+
+function addSet(ex){
+  currentSets[ex].push({weight:'', reps:''});
+  renderSetsFor(ex);
+}
+function removeSet(ex, i){
+  currentSets[ex].splice(i,1);
+  if(currentSets[ex].length === 0) currentSets[ex].push({weight:'', reps:''});
+  renderSetsFor(ex);
+}
+function updateSet(ex, i, field, value){
+  currentSets[ex][i][field] = value;
+}
+
+function saveWorkout(){
+  if(!currentDay){ showToast('Alege întâi ziua A sau B'); return; }
+  const cleanExercises = {};
+  let anyData = false;
+  Object.keys(currentSets).forEach(ex=>{
+    const filled = currentSets[ex].filter(s => s.weight !== '' || s.reps !== '');
+    if(filled.length){
+      cleanExercises[ex] = filled;
+      anyData = true;
+    }
+  });
+  if(!anyData){ showToast('Adaugă cel puțin un set cu date'); return; }
+
+  const today = new Date().toISOString().split('T')[0];
+  state.workouts.push({ date: today, day: currentDay, exercises: cleanExercises });
+  persist();
+  showToast('Antrenament salvat ✓');
+  updateHeader();
+
+  // reset
+  currentDay = null;
+  document.getElementById('pickA').classList.remove('selected');
+  document.getElementById('pickB').classList.remove('selected');
+  document.getElementById('saveBtn').style.display = 'none';
+  document.getElementById('exerciseList').innerHTML = '';
+}
+
+// ---------- History ----------
+function renderHistory(){
+  const card = document.getElementById('historyCard');
+  if(state.workouts.length === 0){
+    card.innerHTML = '<div class="empty">Niciun antrenament înregistrat încă.</div>';
+    return;
+  }
+  const sorted = [...state.workouts].reverse();
+  card.innerHTML = sorted.map(w=>{
+    const exHtml = Object.entries(w.exercises).map(([name, sets])=>{
+      const setsStr = sets.map(s=>`${s.weight||'-'}kg×${s.reps||'-'}`).join(' · ');
+      return `<div class="history-ex"><div class="name">${name}</div><div class="sets mono">${setsStr}</div></div>`;
+    }).join('');
+    return `<div class="history-entry">
+      <div class="history-date">${w.date} — Antrenament ${w.day}</div>
+      ${exHtml}
+    </div>`;
+  }).join('');
+}
+
+// ---------- Stats ----------
+function renderStats(){
+  const card = document.getElementById('statsCard');
+  if(state.workouts.length === 0){
+    card.innerHTML = '<div class="empty">Fă câteva antrenamente ca să vezi progresul.</div>';
+    return;
+  }
+  const allExercises = new Set();
+  state.workouts.forEach(w => Object.keys(w.exercises).forEach(e=>allExercises.add(e)));
+
+  let html = '';
+  allExercises.forEach(ex=>{
+    const points = [];
+    state.workouts.forEach(w=>{
+      if(w.exercises[ex]){
+        const maxWeight = Math.max(...w.exercises[ex].map(s=>parseFloat(s.weight)||0));
+        if(maxWeight > 0) points.push({date: w.date, weight: maxWeight});
+      }
+    });
+    if(points.length === 0) return;
+    const first = points[0].weight;
+    const lastP = points[points.length-1].weight;
+    const diff = lastP - first;
+    const diffStr = diff > 0 ? `+${diff}kg` : (diff < 0 ? `${diff}kg` : `stabil`);
+    const diffColor = diff > 0 ? 'var(--sage)' : (diff < 0 ? 'var(--danger)' : 'var(--text-dim)');
+    html += `<div style="margin-bottom:16px;">
+      <div class="ex-name">${ex}</div>
+      <div class="mono" style="font-size:0.85rem;color:var(--text-dim);">
+        ${points[0].date}: ${first}kg &rarr; ${points[points.length-1].date}: ${lastP}kg
+        &nbsp; <span style="color:${diffColor};font-weight:600;">${diffStr}</span>
+      </div>
+    </div>`;
+  });
+  card.innerHTML = html || '<div class="empty">Încă nu sunt destule date pentru progres.</div>';
+}
+
+// ---------- Header / streak ----------
+function updateHeader(){
+  const sub = document.getElementById('headerSub');
+  sub.textContent = `${state.workouts.length} antrenamente înregistrate`;
+
+  // last 21 sessions as dots (roughly 7 weeks at 3x/week)
+  const row = document.getElementById('streakRow');
+  row.innerHTML = '';
+  const recent = state.workouts.slice(-21);
+  const placeholders = 21 - recent.length;
+  for(let i=0;i<placeholders;i++){
+    const d = document.createElement('div');
+    d.className = 'streak-dot';
+    row.appendChild(d);
+  }
+  recent.forEach(w=>{
+    const d = document.createElement('div');
+    d.className = 'streak-dot ' + (w.day === 'A' ? 'done-a' : 'done-b');
+    d.title = `${w.date} - ${w.day}`;
+    row.appendChild(d);
+  });
+}
+
+// ---------- Backup ----------
+function exportData(){
+  const blob = new Blob([JSON.stringify(state, null, 2)], {type:'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `jurnal-sala-backup-${new Date().toISOString().split('T')[0]}.json`;
+  a.click();
+  URL.revokeObjectURL(url);
+  showToast('Backup exportat');
+}
+
+function importData(event){
+  const file = event.target.files[0];
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = (e)=>{
+    try{
+      const imported = JSON.parse(e.target.result);
+      if(!imported.workouts) throw new Error('format invalid');
+      state = imported;
+      persist();
+      updateHeader();
+      showToast('Backup importat ✓');
+    }catch(err){
+      showToast('Fișier invalid');
+    }
+  };
+  reader.readAsText(file);
+  event.target.value = '';
+}
+
+// ---------- Init ----------
+updateHeader();
+</script>
+
+</body>
+</html>
